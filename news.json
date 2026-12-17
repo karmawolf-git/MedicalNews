@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-17T12:44:17.654Z",
+  "updatedAt": "2026-12-17T19:37:50.591Z",
   "articles": [
+    {
+      "title": "mRNAs change their own sequence to sense a key nutrient - Cornell Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWk8xdC16aGVCdUVCUVJfbEgxS0RmTzFMcVBFYVoyV1hSSHpWc01NQWRIM2p4QWJuRVc5VDBibm51dFFpaElQclEwWWxtUVhrMzdyV2tSYXBwS1dHdDFoV2xfcHZlQVU3eXptcGxlN3k0WUJlRkMzWVRoWWYwR0RpQkRoQS16OVdQblNqYzctZHI0bHVQVmc?oc=5",
+      "desc": "mRNAs change their own sequence to sense a key nutrient&nbsp;&nbsp;Cornell Chronicle",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
+      "title": "Rheumatoid Arthritis: Timely Diagnosis and Early Treatment Initiation Key to Better Prognosis, Analysis... - Medical Dialogues",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQXUyUXppZFpiSkFmUnp3LTdvRVNuVnZSX1N1LXRwZG02MGlfVFlKcm1vc2J6d0xuT0ZDU196OUlWZ3otbzFJc0tCemF4ZEVkYUtLbEtPYUt2aElrS3YtYUhBekhxSGxBWFo3NWlucG5hcGQ1aEY4TFZTczJtRkJzSmV3UGhnTFV5bFVXakMyNmhnQTdpeGV4Q0wwampnWEY4S2dZMkJIVUFWdXlTdzhpNl83SFg0QTdhLWpsSmNjbm9rR3JoUUxGalRtLW0zMFhnM01oYlFPR2luS2UxNjZxZ2xpMjhOVEJyY0RzR2tScWdHUdIB9wFBVV95cUxOVVFZVXVWaDZxY0hPYkx0Ti01V1RGaS1kd09qdzJqUFpteFctRzUxR3RUZDNUcGhXYjd6X2VUbU9OTkotUkpNb3BRb0RJN2pUYThTSmZtSHE0MVAwMXZUVXZIeUN3MER6ZktZLW9OTURyT0pMV21ERElTbTBCb0IxMUFIWEE3TkJJS0Foel9tNGxKTUJGMlE3OW1VVjFITTlWcWZhOUlXdjJsNG0yMVh3M3J5Ui1qNS02U0txSm4wWGJEeVdFX3pjLVdBN2hOT0ZGY3ZKZkVhRW95UExrb2ZyeTRueTZ2bTVuS2N2WTZTR0Y4WXJ4eDNF?oc=5",
+      "desc": "Rheumatoid Arthritis: Timely Diagnosis and Early Treatment Initiation Key to Better Prognosis, Analysis...&nbsp;&nbsp;Medical Dialogues",
+      "pubDate": "Thu, 17 Dec 2026 14:30:18 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
+      "title": "비만율 10년간 25% 증가...고혈압·당뇨병 합병증 예방관리도 미흡 - 의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LaFBYTWRiaHRBMllqYll2ZklTOU11cVdDNjcxR1E2RHpRUWhfZVlNOEg0LUZkNk1ZOG1KMWprNHVuUWhQRHV2dHNMNG1Ea0ZTX2VrQVdBNEpIdXBQc1pKdUFnR3VLb0tRbFE?oc=5",
+      "desc": "비만율 10년간 25% 증가...고혈압·당뇨병 합병증 예방관리도 미흡&nbsp;&nbsp;의학신문",
+      "pubDate": "Thu, 17 Dec 2026 14:13:20 GMT",
+      "sourceId": "gn_norvasc_kr",
+      "sourceName": "노바스크·CCB (국내)",
+      "country": "KR",
+      "prod": "norvasc"
+    },
     {
       "title": "줄기세포 임상연구 4개 “안전·유효성 정부가 직접 검증” - 재활뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JcEVBa1VSdkRDZ2tWTEtGOVptZnRaZlNqMjVkWlg5UTd5emMxS0NPczk1Nm9KNU0zckE4UEtWWVJsb3Y0TDNTWnNVT2hOaEpxVWdhdF9fT2pxU25rWDRJMElqQktnNjY3Qk9n?oc=5",
@@ -12,14 +42,24 @@
       "prod": "celebrex"
     },
     {
-      "title": "세종지역 흡연율 '전국 최저'…고혈압 진단 치료율은 개선 필요 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGxfbFlQX00zM3ZTb0dCQlNvYnp5aWtVUmk5OVJnLVY4bktlZnNFR3BpSHlLcjRKNEZkODk4SG9EOUI4RnVURTVKcHdKLWJ1cTFIcmFfa2xSaHfSAWBBVV95cUxQUVhpb3FBMEctQ1AtYjFRZGZTZ3JnRUYtbFphaU44YUZpRUhEcXJRaGp0aXRFZGdhOU1qOXJvcXNHTGJuVk45dWhpV2dURW0wY29HY3hhZWNnMFAtSWc2MTU?oc=5",
-      "desc": "세종지역 흡연율 '전국 최저'…고혈압 진단 치료율은 개선 필요&nbsp;&nbsp;연합뉴스",
-      "pubDate": "Thu, 17 Dec 2026 08:59:22 GMT",
-      "sourceId": "gn_norvasc_kr",
-      "sourceName": "노바스크·CCB (국내)",
+      "title": "류마티스관절염 해법은 전문진료·산정특례 개선…신뢰 길 찾는다:동아경제신문 & daenews.co.kr - 동아경제",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5",
+      "desc": "류마티스관절염 해법은 전문진료·산정특례 개선…신뢰 길 찾는다:동아경제신문 & daenews.co.kr&nbsp;&nbsp;동아경제",
+      "pubDate": "Thu, 17 Dec 2026 09:18:00 GMT",
+      "sourceId": "gn_celebrex_kr",
+      "sourceName": "쎄레브렉스·관절염 (국내)",
       "country": "KR",
-      "prod": "norvasc"
+      "prod": "celebrex"
+    },
+    {
+      "title": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화 - 메디컬투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5",
+      "desc": "연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화&nbsp;&nbsp;메디컬투데이",
+      "pubDate": "Thu, 17 Dec 2026 08:58:15 GMT",
+      "sourceId": "gn_celebrex_kr",
+      "sourceName": "쎄레브렉스·관절염 (국내)",
+      "country": "KR",
+      "prod": "celebrex"
     },
     {
       "title": "무릎골관절염 줄기세포 임상연구 점검...\"안전성·유효성 검증\" - 뉴스1",
@@ -62,9 +102,9 @@
       "prod": "norvasc"
     },
     {
-      "title": "안트로젠, ANT-301 무릎 골관절염 1/2a상 FDA 승인 - 바이오북미디어",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PWF9QbE8xZ2VEQXMtTzNMOVBzUDVvM0kwd2JmV1EyQy1PUUlBRTdVbUxvQk55Z2tPUWJiN1lTNGRBbXphdGdlYUFDRU1RQ3kyak1uZ0xB?oc=5",
-      "desc": "안트로젠, ANT-301 무릎 골관절염 1/2a상 FDA 승인&nbsp;&nbsp;바이오북미디어",
+      "title": "안트로젠, 무릎 골관절염 치료제 'ANT-301' 美 FDA 임상 승인 - 바이오북미디어",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00TE1nbmpwc3QzZzA0VE9FZTVxMDR3QlQxX2xzSjNfTndyNk9LZ0ZGakZITUs0Rlp4eTk5VjhtODlfY09VNHhINk42UjdGb3NUXzcxVTRR?oc=5",
+      "desc": "안트로젠, 무릎 골관절염 치료제 'ANT-301' 美 FDA 임상 승인&nbsp;&nbsp;바이오북미디어",
       "pubDate": "Thu, 17 Dec 2026 05:44:00 GMT",
       "sourceId": "gn_celebrex_kr",
       "sourceName": "쎄레브렉스·관절염 (국내)",
@@ -72,9 +112,9 @@
       "prod": "celebrex"
     },
     {
-      "title": "안트로젠, 무릎 골관절염 치료제 'ANT-301' 美 FDA 임상 승인 - 바이오북미디어",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00TE1nbmpwc3QzZzA0VE9FZTVxMDR3QlQxX2xzSjNfTndyNk9LZ0ZGakZITUs0Rlp4eTk5VjhtODlfY09VNHhINk42UjdGb3NUXzcxVTRR?oc=5",
-      "desc": "안트로젠, 무릎 골관절염 치료제 'ANT-301' 美 FDA 임상 승인&nbsp;&nbsp;바이오북미디어",
+      "title": "안트로젠, ANT-301 무릎 골관절염 1/2a상 FDA 승인 - 바이오북미디어",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PWF9QbE8xZ2VEQXMtTzNMOVBzUDVvM0kwd2JmV1EyQy1PUUlBRTdVbUxvQk55Z2tPUWJiN1lTNGRBbXphdGdlYUFDRU1RQ3kyak1uZ0xB?oc=5",
+      "desc": "안트로젠, ANT-301 무릎 골관절염 1/2a상 FDA 승인&nbsp;&nbsp;바이오북미디어",
       "pubDate": "Thu, 17 Dec 2026 05:44:00 GMT",
       "sourceId": "gn_celebrex_kr",
       "sourceName": "쎄레브렉스·관절염 (국내)",
@@ -172,6 +212,16 @@
       "prod": "norvasc"
     },
     {
+      "title": "MSD, 경구용 PCSK9 억제제 ‘립펜드라’·로수바스타틴 병용요법 3상 성공 - 헬스오",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53TjhFZjh0WEJYWHN5MFVCR0lkcGxKcWZ4MFFnLUszSlhFVldCOXpRYzlBcFZVcm1KN0NpLTE3NWJuaUFXZTltY2hrRnZFbUctTnd0UHFDWEo?oc=5",
+      "desc": "MSD, 경구용 PCSK9 억제제 ‘립펜드라’·로수바스타틴 병용요법 3상 성공&nbsp;&nbsp;헬스오",
+      "pubDate": "Wed, 16 Dec 2026 23:30:40 GMT",
+      "sourceId": "gn_lipitor_kr",
+      "sourceName": "리피토·스타틴 (국내)",
+      "country": "KR",
+      "prod": "lipitor"
+    },
+    {
       "title": "“검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향” - 데일리메디",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CR2xPZi1PZC1MTmc0d1pzQmlDUE81TzllRm5DWmNtWElBSGVjdkFJaWpic0NfWFpCelpjZDJxZTZzcW4xZlc5cnFnWDJrTEJhWjNwNlBBenB3bC1LbnNOSzl0Zw?oc=5",
       "desc": "“검체검사 위수탁 수가인하 정책, 고혈압 관리 악영향”&nbsp;&nbsp;데일리메디",
@@ -212,16 +262,6 @@
       "prod": "lipitor"
     },
     {
-      "title": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대 - 메디파나뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xNlQxLVdPZ1ZLX2NUWmowaEZYOFlWTHlqMWdWUVdXM3AyREZ6MmVmcU0xRVFmcm5ZR3haWFZtQlJVNE5FbUJyLTZwT1pUbnpWMDZFX1pTdlZCcXFKVTRHWHJ3NnoyaGM4VWlZ?oc=5",
-      "desc": "고혈압은 중증인데 제도는 '경증'…난치성 환자의 사각지대&nbsp;&nbsp;메디파나뉴스",
-      "pubDate": "Wed, 16 Dec 2026 21:01:00 GMT",
-      "sourceId": "gn_norvasc_kr",
-      "sourceName": "노바스크·CCB (국내)",
-      "country": "KR",
-      "prod": "norvasc"
-    },
-    {
       "title": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야 - 메디칼업저버",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbV9ZWUstQ0IzdU1ERll1OVpaWG9rUjNXN1JtX3FGLXF3RXR1dnJNS042QzlvSWpTc0Zmd1NnLUlyRFlndW9yT1N5X0hqT2VGNVh5Uk56NnU4bFc3d1p4Um1rNnBPdkpncVF3?oc=5",
       "desc": "사각지대에 놓인 '난치성 고혈압', 진단·치료 체계 확립해야&nbsp;&nbsp;메디칼업저버",
@@ -242,6 +282,16 @@
       "prod": "lipitor"
     },
     {
+      "title": "When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5",
+      "desc": "When Nerve Pain Won't Go Away: A Look at Advanced Treatments&nbsp;&nbsp;Cache Valley Daily",
+      "pubDate": "Wed, 16 Dec 2026 16:50:47 GMT",
+      "sourceId": "gn_neuro_en",
+      "sourceName": "Lyrica·Neuropathy (Global)",
+      "country": "US",
+      "prod": "lyrica"
+    },
+    {
       "title": "MSD, '엔리시타이드' 스타틴 병용 3상서 LDL 저하 효과 확인 - 더파마뉴스",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0NXVEpKVlBXZVBLb2IxWEtqWWhiNXdnckhCbGtyaU1UdXB2TWRrcENPYWJFUnZOOG5ENThOV09RNkY0TE5aZWlZZXh4MkZnY2RBSnd4Z1BaWlZudmlrSXNDVHJOSDZfTmJGUFlSTjNmTy1xX2FKeHNvby1wenk0RjZBZHhPS3FuRGVJYmlnVk0wYnZPbWZv?oc=5",
       "desc": "MSD, '엔리시타이드' 스타틴 병용 3상서 LDL 저하 효과 확인&nbsp;&nbsp;더파마뉴스",
@@ -255,16 +305,6 @@
       "title": "머크 경구용 PCSK9 억제제, 3상 콜레스테롤 병용시험 성공 - 바이오북미디어",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6STBBdjlkQ043UmVlVDA5NzgtVm42cXdiM1pPNkx2ZHpUQ1lpc3lDM0lQX2NuUDhGZEhhQzRlMmF3NEl6OTh2djVneGdJZW5MSmtfYWJn?oc=5",
       "desc": "머크 경구용 PCSK9 억제제, 3상 콜레스테롤 병용시험 성공&nbsp;&nbsp;바이오북미디어",
-      "pubDate": "Wed, 16 Dec 2026 16:08:00 GMT",
-      "sourceId": "gn_lipitor_kr",
-      "sourceName": "리피토·스타틴 (국내)",
-      "country": "KR",
-      "prod": "lipitor"
-    },
-    {
-      "title": "머크 경구용 콜레스테롤 신약, 병용 3상 목표 달성…LDL-C 감소 우월 - 바이오북미디어",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYTVM1dEZaNnM2amUzbl9Na1JGVGhXX3p1azBldmp3bHBjVms3Ykx0d0pXZ25CMWgtaWRrNE4xaUlCSzdBVHpZcW9BdHRmNWZZSmdrcTV3?oc=5",
-      "desc": "머크 경구용 콜레스테롤 신약, 병용 3상 목표 달성…LDL-C 감소 우월&nbsp;&nbsp;바이오북미디어",
       "pubDate": "Wed, 16 Dec 2026 16:08:00 GMT",
       "sourceId": "gn_lipitor_kr",
       "sourceName": "리피토·스타틴 (국내)",
@@ -292,16 +332,6 @@
       "prod": "lipitor"
     },
     {
-      "title": "고혈압 약, 평생 먹어야 한다? | KBS 261217 방송 - 대한민국 대표 공영미디어 KBS",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxObmFkUi0xYW1QOEQ2enY3TnVBdWVjZDkxWVlRVE55ZEFPYTFMa1ZzSFVGTV9WaktVd3dVMjNmYS1uQmdPZHBHUTRPQjI3RmZ4UmFLOWZ2Q3g1eWQwdjdJaVI1eTlDeTNNTm90ZWY1aEdJMjZ6ZEpTTDZSeGhXYnlkbDFsOWNOUkJrbEJyZmEyRW00dzYtdGdqRE41Ukk1c0lTLS0weUtrX2hta1BNRWFLdFdVdWlXaVZDLXFMY2VxaXdSbG5IZjlrSENQbTRzUndvRVJuTnN1bERtdlYtZjk0a0d2QUpHZHNtWDFpOVNiTDRUWkVYMFFTR1M2cWJPZXdJdFUzSVhsSzk5dEpfeU92QWpleU9vaTNCMXBYeWI1cVVTNks4X0dVd05hZGNnc3ZYQnBOWnVVcUxDMTBvQ3lmSA?oc=5",
-      "desc": "고혈압 약, 평생 먹어야 한다? | KBS 261217 방송&nbsp;&nbsp;대한민국 대표 공영미디어 KBS",
-      "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
-      "sourceId": "gn_norvasc_kr",
-      "sourceName": "노바스크·CCB (국내)",
-      "country": "KR",
-      "prod": "norvasc"
-    },
-    {
       "title": "MSD ‘립펜드라’, 스타틴 병용 임상 3상 성공…복합제 개발 탄력 - 팜뉴스",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIdHpFUVVETGJyd2Vxd1hwLW1Eem44bDdIbzJRZlpXQzRlMFo4OXA0aDFrRVdQbTdrT1FYd1VkbzZ5WkxzTThZSzAxNXFxSDFya1JHYXF6ZXk1X0dHNXF6VWp5NXJzRmdXSWhpQg?oc=5",
       "desc": "MSD ‘립펜드라’, 스타틴 병용 임상 3상 성공…복합제 개발 탄력&nbsp;&nbsp;팜뉴스",
@@ -312,6 +342,16 @@
       "prod": "lipitor"
     },
     {
+      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent-News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5",
+      "desc": "People's Pharmacy: Reader recommends barnyard beauty aids&nbsp;&nbsp;The Crescent-News",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
       "title": "Promise Bio Reports New Clinical Evidence for AI-Powered Protein Function Intelligence in Precision Medicine - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNellfN244Z1FjVHpvV1FPR2dlY2kyek9tVUZvU1J2UHZKbGJTamlGUUF5UXhMLW5NcFJNQjQ4aktMeXRoNkg1UnZHMEFGQVhPZ1drNmVBQUFvMTNGblVGT0hXV3kwZVUtZzRtcDEtYUhCdFNBNm1lX1pESVpSc255Wm4wbTBrSnMzenlHWGx3cERxR2wtT2xxS25nUDdXRlVtZlY5SFJFNzRZaWFFN1psdW9sRVEyR2s?oc=5",
       "desc": "Promise Bio Reports New Clinical Evidence for AI-Powered Protein Function Intelligence in Precision Medicine&nbsp;&nbsp;Quantisnow",
@@ -320,26 +360,6 @@
       "sourceName": "Celebrex·Arthritis (Global)",
       "country": "US",
       "prod": "celebrex"
-    },
-    {
-      "title": "Promise Bio Reports Kidney Disease Study With Pfizer - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanVMMWQ3UTl3SVhfSVZ1a0lSeUVpUmxYSTlQcGYtRWZ4ZDZxWEpRRzdPNFlqYUExdzAwZXFMa2ZoVHpyaU0tcF96TFNCVU1NVWlKNFJPQ1BXb1lvb0NrQmRxbW84SWZxRDU4X0ZSVVcyVlVKWDV4UWJkTGNVUWJFWGRYTFFURmRHXzV1WWZZWVRNY3QtX0s4c3dqNHZxaWViNVJQeFJlOG03anlweG1KRndqWk5ic2NOX2c?oc=5",
-      "desc": "Promise Bio Reports Kidney Disease Study With Pfizer&nbsp;&nbsp;StockTitan",
-      "pubDate": "Wed, 16 Dec 2026 13:41:00 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
-      "title": "Merck’s LIPFENDRA® (enlicitide) Coadministered with Rosuvastatin Met All Primary and Key Secondary Endpoints in Phase 3 CORALreef Combination Study in Adults with Hypercholesterolemia - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNNnpJSnJoNWg5U01qRDdGMVd5V2RKc0VlNjdkNkc5T0Rfb3NnRlpYc1F2VjhHaWl4NnVtSkVtOFhfanRKODZ4a2VBcEdma05tM1VnSW1jNlJBTTFJV3Zra3BERG5ab0lTaUV0YVRtaDZWR2pWQnFnZUIyUTlBanJQRHZSTXo2T2thT1A5eUZmNWQ3VnpKVkMzWmtfb25kVGJ5S3VTd2JiX2duOXRMVnZNSW5keVQ5bTFtRUt3bEs2Y21PSmI2dEVyV3d6RUhHZzRfX0RBS19Pd3MySFJyQXQ0aE5QTThTcmRBM241VG5QOEZIeDM5WlY0R3UtTE5nRk1jTEY3Y0pvaEliaHZPSmNUT0xwMTFUbDdmUUlDSWd2M0NuclhiT29wN1R2YlpmNWlNSlpCZW5TMU1tUFA0VW41Vw?oc=5",
-      "desc": "Merck’s LIPFENDRA® (enlicitide) Coadministered with Rosuvastatin Met All Primary and Key Secondary Endpoints in Phase 3 CORALreef Combination Study in Adults with Hypercholesterolemia&nbsp;&nbsp;BioSp",
-      "pubDate": "Wed, 16 Dec 2026 13:17:22 GMT",
-      "sourceId": "gn_statin_en",
-      "sourceName": "Lipitor·Statin (Global)",
-      "country": "US",
-      "prod": "lipitor"
     },
     {
       "title": "Meta-analysis Finds Limited Precision-Medicine Signal in LDL-C Therapies - Bioengineer.org",
@@ -390,6 +410,16 @@
       "sourceName": "Lyrica·Neuropathy (Global)",
       "country": "US",
       "prod": "lyrica"
+    },
+    {
+      "title": "검사 수가·약가 인하에 고혈압학회 우려...“합병증 관리 위축 가능성” - 의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LT1lpcV9DR1h5SDhTSzFfSjNTZUVZUG9EUnVPM0JROE8zTHNhdTBpSXdhU2JYTDZPcXZaMFM0ZDFvOEFFa3M0eklheW1RbVhLbGxwYUY3MWhvall1aU9Qc1NoZ2p5clJ1QVE?oc=5",
+      "desc": "검사 수가·약가 인하에 고혈압학회 우려...“합병증 관리 위축 가능성”&nbsp;&nbsp;의학신문",
+      "pubDate": "Wed, 16 Dec 2026 08:55:12 GMT",
+      "sourceId": "gn_norvasc_kr",
+      "sourceName": "노바스크·CCB (국내)",
+      "country": "KR",
+      "prod": "norvasc"
     },
     {
       "title": "Rheumatoid Arthritis Patients Had Higher ERAP2 Levels During Anti-TNF Treatment - Bioengineer.org",
@@ -542,14 +572,14 @@
       "prod": "lipitorplus"
     },
     {
-      "title": "When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5",
-      "desc": "When Nerve Pain Won't Go Away: A Look at Advanced Treatments&nbsp;&nbsp;Cache Valley Daily",
-      "pubDate": "Tue, 15 Dec 2026 10:45:00 GMT",
-      "sourceId": "gn_neuro_en",
-      "sourceName": "Lyrica·Neuropathy (Global)",
+      "title": "Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win - Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW5EX3FUY1k1Y3VucEpheEFyU3J0eF9fdnlsNUVqMGhRYTJRVjEzX3FNS2N5aG1nREU5LW5iU18yaW1LcFk5MDVqUVplaEpGZDZyMC00SllOaGhyRjlfVEdqelBMZ1ZSOGx6Nm9lZXpsXzNCWS1iWl9QSnozMnp2MU1CQXlyTmFyc3FJcktmZ2hwVmljWUhicHNza0ZiRlAzaTQ0?oc=5",
+      "desc": "Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win&nbsp;&nbsp;Fierce Biotech",
+      "pubDate": "Tue, 15 Dec 2026 13:53:57 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
       "country": "US",
-      "prod": "lyrica"
+      "prod": "celebrex"
     },
     {
       "title": "EULAR 2026: Redefining Inflammatory Arthritis Care - EMJ",
@@ -576,16 +606,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUG9zRzI4QlJ4Mmw1aFBINkZMbW1oNzZMXy1HZ0JKemJIdkJjLUZkRlNLOWhzSWFHdkxlOTJGQnFUeVREQzFhR001cUNiLTRudGxScm1lV0RQa2dicDZEbDNIdHdaLVRtUjV3M2tpNU91VFY5eGtROHhtUTY2Sk4tRDBYb0FzSGpNN0NJ?oc=5",
       "desc": "Review Finds COX-2 Cancer Treatment Evidence Remains Mixed&nbsp;&nbsp;Bioengineer.org",
       "pubDate": "Tue, 15 Dec 2026 07:36:05 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
-      "title": "Many Boxed Warnings in Dermatology Lack Supportive Data - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQXzZGVGkyeFJiUHVsNS1HS2g5OEtPMmg2RjZ0Z21GbHMtT3E0UFBBaVZtdl9XWWxPS0RjeFk4ZHNSdEhNR2doWHJiVHVXTHNvSkI3ejc3U1JKS09jZmtqaWNHZFJ6bGZpaUdvTGxmTGFrWlloaW12T01aX2QzVkNjLVlCWFdCSHMwbHlOQ3NxUjFoTW8tbThoQ1BXLUdxaEZGN1VmWA?oc=5",
-      "desc": "Many Boxed Warnings in Dermatology Lack Supportive Data&nbsp;&nbsp;Medscape",
-      "pubDate": "Tue, 15 Dec 2026 06:04:39 GMT",
       "sourceId": "gn_arthritis_en",
       "sourceName": "Celebrex·Arthritis (Global)",
       "country": "US",
@@ -652,6 +672,16 @@
       "prod": "celebrex"
     },
     {
+      "title": "난치성 고혈압 환자 치료 환경 개선…16일 정책 토론회 - 메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93VHBTcjFwLUZWam5OdXp4NmJfU25CUmJaQWhrcGNJeUZCWUJFeXFOUmUyeGI2SnRjazVXYTNoSUhoamxUYkItRnkyT3NqMUZWb29FS0l6RThCdEVjRnB4d2lMaDJ6Wl8wOERj?oc=5",
+      "desc": "난치성 고혈압 환자 치료 환경 개선…16일 정책 토론회&nbsp;&nbsp;메디칼타임즈",
+      "pubDate": "Tue, 15 Dec 2026 00:18:30 GMT",
+      "sourceId": "gn_norvasc_kr",
+      "sourceName": "노바스크·CCB (국내)",
+      "country": "KR",
+      "prod": "norvasc"
+    },
+    {
       "title": "스타틴 5년 투여 효과 30년 후까지 지속, 심혈관 사망 16%↓ - 메디칼트리뷴",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0teDVjZzJTSkgxbkpSODQwZlBsWlVjSEU1dVFQdFZiRHlBSXcwTGR3N29hNTlVMUJfUjBTNVN2REQ2OTlOeDVFZjNPN1EwN3BjOTc4OWxpdHFEd2NfVmpiNkdDeFJ3cDRtcmJ3VDhDS0ZobG9jSEE?oc=5",
       "desc": "스타틴 5년 투여 효과 30년 후까지 지속, 심혈관 사망 16%↓&nbsp;&nbsp;메디칼트리뷴",
@@ -702,6 +732,46 @@
       "prod": "lyrica"
     },
     {
+      "title": "AbbVie's Upadacitinib Succeeds at Week 16 in Phase 3 Study of Patients with Moderate to Severe Hidradenitis Suppurativa Where Limited Treatment Options Exist - Investing News Network",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZF90eG1OTGZRTV8zNzVpVHJsUmlGM3VsUkFtdWhuRWNjRGdKY1g3LUVwbWNhTWtHSlZHOGZOdlNVVXZ0RlZ5eVgxR1lKVUhwRTlpcnZ3LTVSLVJCTlNnTkFHWkJOZzUwOFdlZnpQU0tMd181NHlBT1pLQnZrT0NybFROdHB3b1M4bmtZNDZSYlRYd1Rmd3prM3ptdFZSbzZhRGMxTUtLX0EtUU9TTExkU2ptbE92YmxhLTZ3eFloenpta3R6LVVvYXk2T3hUZ2dxSGFuMXhubVRyQkhmSWtBdDFLNTk3X05aVTAwV3JUbFVpN3FwT0dYZ3VxQk11OHRYeU9Tc0pVV2lPZ3VBd2EzU1ln?oc=5",
+      "desc": "AbbVie's Upadacitinib Succeeds at Week 16 in Phase 3 Study of Patients with Moderate to Severe Hidradenitis Suppurativa Where Limited Treatment Options Exist&nbsp;&nbsp;Investing News Network",
+      "pubDate": "Mon, 14 Dec 2026 14:46:00 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
+      "title": "FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema - BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5",
+      "desc": "FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema&nbsp;&nbsp;BioSpace",
+      "pubDate": "Mon, 14 Dec 2026 14:34:05 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
+      "title": "Novel review maps full spectrum of IL-6 targeted therapy for immune-mediated inflammatory diseases - EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTZWJjVFhNSlVvRmpFQWt4cDNTaWtNWnhReUlwdU9ldWU1b3VndmFiMlBUMk9ucTZlcU9DMFhXeFZKZ25LYTZXZkR1Z3QzY00wWlFjUlB6M05ZazhE?oc=5",
+      "desc": "Novel review maps full spectrum of IL-6 targeted therapy for immune-mediated inflammatory diseases&nbsp;&nbsp;EurekAlert!",
+      "pubDate": "Mon, 14 Dec 2026 13:19:06 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
+    },
+    {
+      "title": "다품목 관리 피한 ODT...로수젯 후발 등 51품목 합류 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sOUkyQWExRWwtalBMWjZuX211ckdpOXdrbUFLWWROSzJEUTZTeHByQnVyU2pWdTRJOF95THVvcGZqY1RIZm53NHRDamx3ZGJV?oc=5",
+      "desc": "다품목 관리 피한 ODT...로수젯 후발 등 51품목 합류&nbsp;&nbsp;데일리팜",
+      "pubDate": "Mon, 14 Dec 2026 12:04:08 GMT",
+      "sourceId": "gn_lipitorplus_kr",
+      "sourceName": "리피토플러스·에제티미브 (국내)",
+      "country": "KR",
+      "prod": "lipitorplus"
+    },
+    {
       "title": "Merck (MRK) Nears EU Approval For First Oral PCSK9 Inhibitor - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVmpyZFEtNndtNlRsdHZoWk1CcUx0dnpoTTE0dGZULXBmOXE4X0ZJNmVDUV9vZ19hRWFGQTlYaUFNUHdQOVZGR3pWb2FNQS1aVkkwMFprcHNUb1dlRjZBT2F5cVFsN0YtV0ZPa3hGS0w4TXRpU2Q2b292amU2aV94V1hJQ0RHYjljNlVMNUQwRUt1MGpWR0gzcFBWVXFKcV81eE03dmR2QVlDOC1wWVlBWTBlMTZydVFiLVhsR3ppOHVSMDJBS2Q3WEhKeTM5clXSAdQBQVVfeXFMTzgxdGU5eTZVekZualdfa054b0I0bFdfeHFaczRINktGU1QtaHdGa2VJMTRRa0hzdDFkSWxCdnNJQWhvbldzWG9nU21VR1hyYXdobFNpV1U2RzUycm9YeV9Uek1KcE85eXVtbjlNeEszYXJmaDR1VmFoMTRrOE1KdFZXa19IY25zb2wzZFplQ0tNMGZXRnFZSEUzdGhReTNWbTJucEw0WjljYUlKc05IWFVmRVRDTElUeTAwN2YycHBIQnduZDUwRUpYLTNOQm4zS0VGMFQ?oc=5",
       "desc": "Merck (MRK) Nears EU Approval For First Oral PCSK9 Inhibitor&nbsp;&nbsp;Simply Wall St",
@@ -746,16 +816,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CaFdlMENHUUdOclBCTzI4OGgxUXBXOVA2ZTRHeTBieU5yM3N6eEhPZnlZY05UWDZFbWx5UndqMEZOcUtzZnhUMUVfRzhxM09qSEhsaHppYXZPMkExVDBhMTlKYTNMUWVaODFv?oc=5",
       "desc": "[HIT알공] 메디포스트, 무릎 골관절염 주사제 국내 2b상 신청&nbsp;&nbsp;히트뉴스",
       "pubDate": "Mon, 14 Dec 2026 09:13:52 GMT",
-      "sourceId": "gn_celebrex_kr",
-      "sourceName": "쎄레브렉스·관절염 (국내)",
-      "country": "KR",
-      "prod": "celebrex"
-    },
-    {
-      "title": "무릎 골관절염 냉각 고주파 열응고술, 신의료기술 인정 - 뉴스더보이스헬스케어",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZnFoVkFNQ24zV3g2VDBNRHVjZndLOEZIUU1Oc0xmRG1TN1N0bzF0OEdacGlpcDY0ZThTcVF4UTB3Ymo4a1VYSXZrOTVFN0tpdkhFd0pQeWo5R3pUZllYYllFc05TRzZNQVFGcnVjZw?oc=5",
-      "desc": "무릎 골관절염 냉각 고주파 열응고술, 신의료기술 인정&nbsp;&nbsp;뉴스더보이스헬스케어",
-      "pubDate": "Mon, 14 Dec 2026 08:23:16 GMT",
       "sourceId": "gn_celebrex_kr",
       "sourceName": "쎄레브렉스·관절염 (국내)",
       "country": "KR",
@@ -862,26 +922,6 @@
       "prod": "celebrex"
     },
     {
-      "title": "메디포스트, 주사형 무릎 골관절염 치료제 ‘SMUP-IA-01’ 국내 2b상 착수 - 더바이오",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVmVMeUU4czZjZm5reGN1TlNnbmFDQXNJR2tGdnpaY1hqX1JaOTdEaEtyVS12emE5ZnJLQ0lhNVVremk4aG9kMG5rZFBaN3dvcmw2MF9Pc0plVnVWVDJyRUpvdVNpY1VRR1lVcdIBcEFVX3lxTE5ZUjhaamF4dUJsQWl6MFdIdUEtYjJ0RFdGRHlldU5OVmMzUm9ad1JramRiNUhTY0xhSGs3aVBEZXdNZ1MxUG1aSGMwVUZoYWJNdG04TnoycE5KYzNBM2ZDU2h3WHFRMHJ5YW9Pb2pseEg?oc=5",
-      "desc": "메디포스트, 주사형 무릎 골관절염 치료제 ‘SMUP-IA-01’ 국내 2b상 착수&nbsp;&nbsp;더바이오",
-      "pubDate": "Sun, 13 Dec 2026 22:57:59 GMT",
-      "sourceId": "gn_celebrex_kr",
-      "sourceName": "쎄레브렉스·관절염 (국내)",
-      "country": "KR",
-      "prod": "celebrex"
-    },
-    {
-      "title": "메디포스트, 주사형 무릎 골관절염 치료제 'SUMP-IA-01' 임상 2b상 착수 - 약업신문",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbDRhWnd6R3pXWld5cGxhcHNlZGpLQ3hLQmVkekR6Mmc4OV82ejlzVTlhNXNQbHcwVGhlTXUxU3dFa2FacDc1WVlXQWlNTGVJMk5Cb3hGNDJobE9lcFhoNG1uWDNGUQ?oc=5",
-      "desc": "메디포스트, 주사형 무릎 골관절염 치료제 'SUMP-IA-01' 임상 2b상 착수&nbsp;&nbsp;약업신문",
-      "pubDate": "Sun, 13 Dec 2026 22:51:00 GMT",
-      "sourceId": "gn_celebrex_kr",
-      "sourceName": "쎄레브렉스·관절염 (국내)",
-      "country": "KR",
-      "prod": "celebrex"
-    },
-    {
       "title": "Oral PCSK9 Drugs Lowered LDL in Five Trials, but Outcomes Remain Unknown - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2l0WEF0Z1VQSUtmR183WVJTMjJjRXlkYXVxeWVER0ZJaXZrZ1ltaUVaMEdidFk0T1B4QmRWY2ttRC1RWmc2MWxNbkJRS1N3MUNJRUI2V3cxM1cwRUtNMWhpNTZwelFjd2d5NzdxUXJKdVl5T2xoRnR2clhXUldabnFSektLUzVRX3laWGdoWWt4dW4tUXdNNElROHI?oc=5",
       "desc": "Oral PCSK9 Drugs Lowered LDL in Five Trials, but Outcomes Remain Unknown&nbsp;&nbsp;Bioengineer.org",
@@ -902,13 +942,13 @@
       "prod": "norvasc"
     },
     {
-      "title": "Integrated in vitro, in vivo and in silico characterization of a freeze-dried celecoxib-HP-β-cyclodextrin complex - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zWFF6VVd5ZHFzeS1LYnFUTEZYNm44Y2lUdHZRT29pTm1KN0VQQVB1dGxGOHlxTUprYVBRSmtfOHlZdW40OHhZSmlORWg2MEwxMXplT2lQQjdyTFVaWjR3?oc=5",
-      "desc": "Integrated in vitro, in vivo and in silico characterization of a freeze-dried celecoxib-HP-β-cyclodextrin complex&nbsp;&nbsp;Nature",
-      "pubDate": "Sat, 12 Dec 2026 04:52:54 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
+      "title": "류마티스관절염 전문진료·산정특례 개선 국회 토론회 21일 개최 - 메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hdWs2U3owMm14dzdBWURVOUxCaVFwQUF1cVYtRDdOTHpjc3BkY2cwSlZRZVVsTWtOSXE1SFczd0dmaFA2Vmsta1k3bDJuXzgyRGl1bmRBLUY3elVqWXZJdGFuby0?oc=5",
+      "desc": "류마티스관절염 전문진료·산정특례 개선 국회 토론회 21일 개최&nbsp;&nbsp;메디포뉴스",
+      "pubDate": "Sat, 12 Dec 2026 04:21:26 GMT",
+      "sourceId": "gn_celebrex_kr",
+      "sourceName": "쎄레브렉스·관절염 (국내)",
+      "country": "KR",
       "prod": "celebrex"
     },
     {
@@ -952,20 +992,20 @@
       "prod": "lipitor"
     },
     {
+      "title": "(enlicitide) to Reduce LDL-C in Adults With Primary Hypercholesterolemia or Mixed Dyslipidemia - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQb3JUczFGUDhodWNCNWpodjRnNkozQ2hiQWRHRHd2V3hiTjhWaUpvOUdCc05GRVFQWW1qV1phbjFpM1gwcUdsdE9QTkR5dDRRZEROSnJzUkxqTFRHYkFELUJoZ3FMTEVud0RsR295Q2h5cDZjMk9hWnVkc0JiNnRna2tQZVdsalRsSkJHdkRENUt5MFZGWlZ0c1FSdG1CLWVBTjFXc3BBQjA4cm5fZ2F6Vk9ManRfbFNnQS03bksya3cyZlBqcDZna3R3RWRqeG5MWm9fT2F3WTY4eENSdkFBd1h3UkNSaG1FRkZZUldiODhZYlNneW9EZ3QycGhDTjMtTXFTcTAyTFZQSHJObmM1R3BrcGpRempDSlhYMjFWcUIwXzdzLVktUThVZw?oc=5",
+      "desc": "(enlicitide) to Reduce LDL-C in Adults With Primary Hypercholesterolemia or Mixed Dyslipidemia&nbsp;&nbsp;Business Wire",
+      "pubDate": "Fri, 11 Dec 2026 12:10:00 GMT",
+      "sourceId": "gn_statin_en",
+      "sourceName": "Lipitor·Statin (Global)",
+      "country": "US",
+      "prod": "lipitor"
+    },
+    {
       "title": "‘스타틴’ 부작용, 어디까지 확인됐나… 66개 항목 분석해보니 - 하이닥",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OaDJscTlZOWI4SjI3clBiWW50UUxPY2NjWTBncEF0NDBpNXJjSmdMdzJ0aHRfcTBfa2EyVFQ0NUtxOUQ3THdramI1TVdxdFJ0UFRTOHgwaWFPaU9aenV4MDdLb3hxWWhvUnc?oc=5",
       "desc": "‘스타틴’ 부작용, 어디까지 확인됐나… 66개 항목 분석해보니&nbsp;&nbsp;하이닥",
       "pubDate": "Fri, 11 Dec 2026 11:30:00 GMT",
-      "sourceId": "gn_lipitor_kr",
-      "sourceName": "리피토·스타틴 (국내)",
-      "country": "KR",
-      "prod": "lipitor"
-    },
-    {
-      "title": "개정 이상지질혈증 지침 '조기·적극 치료'…한미 '로수젯' 주목 - 청년의사",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTzhWbHpBYWdmeXNZdmhoNU9uVGZwcUFMOXF6YnpyVUdkY0ZfMl9nbWRsa0w0em1HVDJHRmZSR1F4SndYd1REY2JCXzV5b0JJSUtfUDkyZVdnVWVad2wyUzBKdC1uYjIxVzV3Mk90MGTSAXRBVV95cUxNemRzQlpsZW5LcVhFbHNQUGVaR2xURFRLZnZQZmxrTm9BWTRmLUhEdHdXT3U4ZDhvb2lYeVY1SmVZTlBhZ1llRUZBdThVdWNEWGdDME5oOVFySmk5OHVOVGZLdEpHeEUycFVHOXZTbVU3MU02MQ?oc=5",
-      "desc": "개정 이상지질혈증 지침 '조기·적극 치료'…한미 '로수젯' 주목&nbsp;&nbsp;청년의사",
-      "pubDate": "Fri, 11 Dec 2026 08:28:53 GMT",
       "sourceId": "gn_lipitor_kr",
       "sourceName": "리피토·스타틴 (국내)",
       "country": "KR",
@@ -1012,16 +1052,6 @@
       "prod": "lipitor"
     },
     {
-      "title": "한미약품 \"로수젯, 심혈관질환 1·2차 예방 위한 LDL-C 관리 옵션\" - 헬스이슈앤뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cVl4TVp2eHBycWJNVm1BZGhic1FNOVBYTGlQS3hlTDZsa0x2VWZOUG03Zl91aGhkczVLbVBLYkpSOHRyQ0puN05DLXpJemFCR3hfSDFGQTZHY25wXzFEek1fS29ZM1Jj?oc=5",
-      "desc": "한미약품 \"로수젯, 심혈관질환 1·2차 예방 위한 LDL-C 관리 옵션\"&nbsp;&nbsp;헬스이슈앤뉴스",
-      "pubDate": "Fri, 11 Dec 2026 02:58:55 GMT",
-      "sourceId": "gn_lipitorplus_kr",
-      "sourceName": "리피토플러스·에제티미브 (국내)",
-      "country": "KR",
-      "prod": "lipitorplus"
-    },
-    {
       "title": "종근당, 스타틴·에제 생산 확대…저용량 위수탁까지 거점 넓혀 - 데일리팜",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90WDFuNVBpRXZyXzM3b1RpdkJhUU9qTHBJYUhJQV85cXZUa2JTNHdZbE0tc2ZBZmJaeWU0dHlNOWRUblZDOWxyZXBVRjJJa2Q1clhvX3lR?oc=5",
       "desc": "종근당, 스타틴·에제 생산 확대…저용량 위수탁까지 거점 넓혀&nbsp;&nbsp;데일리팜",
@@ -1030,16 +1060,6 @@
       "sourceName": "리피토·스타틴 (국내)",
       "country": "KR",
       "prod": "lipitor"
-    },
-    {
-      "title": "Sotyktu’s Psoriatic Arthritis Launch Gains Traction Among Existing Prescribers, but Broader Adoption Remains Measured, According to Spherix Global Insights - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaE5FTXJTc0FVQ2wtdm11UVFvSHMtYW8teHVpVTh6cm9BTDhCdVBNZHZoWkNlQ1M0UVg3UFRjLTJLMzdQakViREcxNXNtTnI4WkdDZHVFS2VNSGJzdC05cF9YbFBmdG9KVG02T3ZvbTkyZXFRQS1HOEVTX2VqbWZ4M1RaWFVXZU44VTJWWVZIUE84MGtLUVlIbGttdUt4Y2R5TG5R?oc=5",
-      "desc": "Sotyktu’s Psoriatic Arthritis Launch Gains Traction Among Existing Prescribers, but Broader Adoption Remains Measured, According to Spherix Global Insights&nbsp;&nbsp;Yahoo Finance",
-      "pubDate": "Thu, 10 Dec 2026 20:14:00 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
     },
     {
       "title": "Shock Wave Therapy Shows Early Promise Against Nerve Pain, Review Finds - Bioengineer.org",
@@ -1072,26 +1092,6 @@
       "prod": "lipitorplus"
     },
     {
-      "title": "MedPacto secures US patent for bone disease drug candidate MP2021 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUptR1Bzc1hBbHJ0RXA0Ny10OUE5c05mUVZqcms5aWRFVTY5aktTLXRxYWx3UVQyeXRaalZGQUFvVmxrdjZweTN2TTUwMkN3alJNejYtRGxfa041MkI3MkxOOVYxSTZiS0psZHRWbkNYbzBqWFZMNVZaZ3VGakFVSdIBlAFBVV95cUxOOW9hUGNkbFpkemhwV2xzbjdCd1JqcXNyajhob0V0QzdNQlZQYV9PVUh5Q2VZek5qck04T1YyQ1RwTHFvVVBucEhwQkRwbjdsZ3lmcFdJRkdpZnpRVzYtNzZBMUdiSFRXbXVNenh4VzVYQ2Q2MEotWWlXdllmcXZlNmJES281a3A1OENCN1hiTms1ajNQ?oc=5",
-      "desc": "MedPacto secures US patent for bone disease drug candidate MP2021&nbsp;&nbsp;Chosunbiz",
-      "pubDate": "Thu, 10 Dec 2026 01:32:00 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
-      "title": "Triaging Diarrhea in Metastatic CSCC With Autoimmune History - CancerNetwork",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamtwYmdadUV2b1RJR2tPR2l0ZlcxSlBqRUtyUWIwcVlFSGd0Q3M2WGw4aHVlQzBKb2xTTTFiclcxUjhCU3gtNFVGdjNIZFZxNGFkbGR5WFBDMUhYNmtBcldTd21qY0xjYWdTRWZWRXQxRW55MkdzdjFmQ1VNUmJFRTdLb0hKU2w0OE5BS1M0LVBBd3F1NkZsMTZ5Yw?oc=5",
-      "desc": "Triaging Diarrhea in Metastatic CSCC With Autoimmune History&nbsp;&nbsp;CancerNetwork",
-      "pubDate": "Wed, 09 Dec 2026 20:53:44 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
       "title": "Pregabalin Market Size, Share & Forecast 2036 - Fact.MR",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdW9pbnBXeXo3V3dYck5hR2M5ckRoQWNuUi1CeEM0R3pTZ1dvcTZJZ2VZSC1RLUhySEFBa2I3MzV6TmttSFh2RzZveWFxNVcyTHBDZGxNSFZuMVk?oc=5",
       "desc": "Pregabalin Market Size, Share & Forecast 2036&nbsp;&nbsp;Fact.MR",
@@ -1102,16 +1102,6 @@
       "prod": "lyrica"
     },
     {
-      "title": "People's Pharmacy: Don't overdose on Brazil nuts! - The Crescent-News",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk45bm1aN0NhQ0I3cXlkWm5XUEx6bVVULTdTamdwM19xdWZRdHlaM25MS1FzUVRBeXVucDM4bDBrNFZ2TlQ4ODRBZ0U1ZzZwSldqak9PWEpwMlRHaUprSHgtemJtc01NUzdTQndLNTAteFB5OWxWU0VzZ2ZnWndoZUk4UmM2Wk9MRGRZUGtfMFNNTmhEcWVjQ0UwYlc3UG13bUt5WE5Jb28tQ1lsZDhuUzcxN3I4ZHNYTWJNM014TlRaMUh2cndEMTd6U18yUUplT2hFVUN4aFJ0VlVGZlB6M1JoQXB2UE9BSXVJOERHWQ?oc=5",
-      "desc": "People's Pharmacy: Don't overdose on Brazil nuts!&nbsp;&nbsp;The Crescent-News",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
       "title": "[한미약품] 심혈관 위험도별 치료 전략 제시… LDL-C·혈압 관리 강조 - 뉴스더보이스헬스케어",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBacXYzeHpFTUhJZHZDbXhVcjNURW5sRFlveVdJZXZNYUFua3E5QlVhTVNpcWNmZUNaZy1hR0xsalRLaEpPSkswcUxaMnN4ekxXVW0wdDdiUWt2Y29wcWJVbjBRTV9xZkNNMTF4LWRCMA?oc=5",
       "desc": "[한미약품] 심혈관 위험도별 치료 전략 제시… LDL-C·혈압 관리 강조&nbsp;&nbsp;뉴스더보이스헬스케어",
@@ -1120,6 +1110,16 @@
       "sourceName": "리피토플러스·에제티미브 (국내)",
       "country": "KR",
       "prod": "lipitorplus"
+    },
+    {
+      "title": "New and emerging targeted therapies for ulcerative colitis: evidence and clinical positioning - Frontiers",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb0lsT3p3d2FKdzBRSTF3Z0Z0VmVJLVVERjVYVjd1Uk5Ib0ZMYndwcHBCSkh6QWdqdlBZamltVGFwb0xmRzFVWUNWWXRUdy1MWk9uYzY0VW1XQUdfcDRGazVyQ0YyWEk5VEstVjRiTENncThycmFyS3JseHFFNlhFb1NXb0ZYOGxXU1VSSWI1dXlkZw?oc=5",
+      "desc": "New and emerging targeted therapies for ulcerative colitis: evidence and clinical positioning&nbsp;&nbsp;Frontiers",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "sourceId": "gn_arthritis_en",
+      "sourceName": "Celebrex·Arthritis (Global)",
+      "country": "US",
+      "prod": "celebrex"
     },
     {
       "title": "Hanmi highlights early, intensive cholesterol and blood pressure control at APCIS 2026 - Korea Biomedical Review",
@@ -1185,7 +1185,7 @@
       "title": "TG-C 임상시험이 남긴 ‘골관절염 신약개발’ - 데일리메디",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5NWVMME1qM0M2elFpTFphcVJOblp3VnRJSHhOQWx5bUF1aHZpcE0wbnB5VjV4QVdLQUZXdlJjUXhoVVVralVnUl9iSnc3WDlveUh0RmRzcWxVZWdPdWZWZHJFYkRQdXFtQ1RHOVpzUGRRdFBf?oc=5",
       "desc": "TG-C 임상시험이 남긴 ‘골관절염 신약개발’&nbsp;&nbsp;데일리메디",
-      "pubDate": "Tue, 08 Dec 2026 02:38:00 GMT",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
       "sourceId": "gn_celebrex_kr",
       "sourceName": "쎄레브렉스·관절염 (국내)",
       "country": "KR",
@@ -1292,24 +1292,14 @@
       "prod": "all"
     },
     {
-      "title": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea® - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTlRSVM5Yjh2c3RWS01laHJSd0tRVW84eVdlZUw3MWhoRDU0di04THpmZGFGdEhOeTREZjFvVDBZcVJRU2hua0xhQlp2U1h3SXlfcS1uYVBLT2FGQXVtdEhuX2JVNEFueFh4RTdwdmlVZXZhdURYanJ4eHowU1V3c2tNMWl6MFNrUFVhZ3VQMW1wOEJTRm1RTnNYaVNHcDZXaE9OekhSbm9YU3JRdWNRQ1JMbm1Vc2ZuYzJQYlJTb2ltY3ZhbmV4bHI1d3J5aU5oTVJqT3RGVjF3TVF1cEY5OUFmZDV4bVBa?oc=5",
-      "desc": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea®&nbsp;&nbsp;GlobeNewswire",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "sourceId": "gn_arthritis_en",
-      "sourceName": "Celebrex·Arthritis (Global)",
-      "country": "US",
-      "prod": "celebrex"
-    },
-    {
       "title": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5",
       "desc": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시&nbsp;&nbsp;THE MOST(더모스트)",
       "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "sourceId": "gn_caduet_kr",
-      "sourceName": "카듀엣·복합제 (국내)",
+      "sourceId": "gn_lipitor_kr",
+      "sourceName": "리피토·스타틴 (국내)",
       "country": "KR",
-      "prod": "caduet"
+      "prod": "lipitor"
     },
     {
       "title": "동구바이오제약, 3제 복합제 허가 이어 후속 임상…고혈압·고지혈 시장 확대 - 메디코파마",
